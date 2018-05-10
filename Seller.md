@@ -1,4 +1,6 @@
 # Seller
+***
+
 A seller has the right too:
 * Register
 * Update Profile
