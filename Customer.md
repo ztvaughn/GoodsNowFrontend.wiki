@@ -1,7 +1,7 @@
 # Customer
 A customer has the right too:
 * Browse Products by Category
-* Add Items of Cart
+* Add Items to Cart
 * Checkout
 * View Order History 
 * Login
