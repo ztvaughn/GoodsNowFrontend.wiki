@@ -1,4 +1,4 @@
 # Welcome to GoodsNow!
 
 ***
-Goods Now is an application that aims to link todays growing number of online shoppers with local businesses. Achieving this by deploying a single page web application powered by Angular. With a Java backend managed by Maven utilizing Hibernate and Spring frameworks with a connectivity to an Oracle database all hosted by AWS. Also using Java EE to provide connectivity between the back and front end of our application. All developed with an Agile methodology and a continuous deployment approach to maximize the speed of delivery and ensure a releasable features as soon as possible.
+Some of the most popular ecommerce sites today are owned by billion-dollar corporations. These corporations are not only destroying small businesses they are killing the American dream. Our app aims to resolve this issue by designing an ecommerce site that is tailored for local businesses. An app that gives you the convenience of online shopping and the gratitude of supporting local businesses. Our mission is to connect online shoppers with small local businesses. Let America to dream again.
