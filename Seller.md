@@ -1,7 +1,7 @@
 # Seller
 ***
 
-A seller has the right too:
+A seller has the right to:
 * Register
 * Update Profile
 * Login
