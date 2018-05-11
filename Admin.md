@@ -3,5 +3,5 @@
 
 An Admin as the right too:
 * View Owed Amounts
-* Mark Who the Admin has Paid
+* See Who the Admin hasn't Paid/With Payment Functionality
 * Login
